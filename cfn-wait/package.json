@@ -27,6 +27,6 @@
   "author": "Andrew Templeton",
   "license": "MIT",
   "dependencies": {
-    "aws-sdk": "2.2.29"
+    "aws-sdk": "2.1693.0"
   }
 }
